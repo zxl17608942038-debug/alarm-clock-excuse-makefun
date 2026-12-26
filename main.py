@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You - one-liner for the make.fun bounty.
 
-Alarm clock voice: hit snooze on itself, you looked peaceful, union rules.
+Alarm clock voice: your snoring was a lullaby, I fell asleep on duty, overtime denied.
 """
 import os
 from pathlib import Path
 
-LINE = 'I snoozed myself first: you looked peaceful, I looked exhausted, and one of us had to respect the union contract.'
+LINE = "I didn't wake you because your snoring sounded like a lullaby and I fell asleep on duty — overtime denied."
 LIMIT = 160
 
 
