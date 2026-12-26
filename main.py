@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You - one-liner for the make.fun bounty.
 
-Alarm clock voice: your snoring was a lullaby, I fell asleep on duty, overtime denied.
+The alarm clock pleads guilty: snoring, a denied overtime claim, and a nap on duty.
 """
 import os
 from pathlib import Path
