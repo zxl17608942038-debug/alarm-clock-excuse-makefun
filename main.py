@@ -6,7 +6,7 @@ Alarm clock voice: your snoring was a lullaby, I fell asleep on duty, overtime d
 import os
 from pathlib import Path
 
-LINE = "I didn't wake you because your snoring sounded like a lullaby and I fell asleep on duty — overtime denied."
+LINE = "I fell asleep on duty: your snoring was a lullaby, and my overtime request was denied."
 LIMIT = 160
 
 
