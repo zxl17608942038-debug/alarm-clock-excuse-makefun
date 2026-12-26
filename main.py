@@ -6,7 +6,7 @@ Alarm clock voice: hit snooze on itself, you looked peaceful, union rules.
 import os
 from pathlib import Path
 
-LINE = 'I hit snooze on myself, okay? You looked so peaceful, and frankly my union contract says one of us gets to rest.'
+LINE = 'I snoozed myself first: you looked peaceful, I looked exhausted, and one of us had to respect the union contract.'
 LIMIT = 160
 
 
